@@ -1,0 +1,10 @@
+PLAN.md
+.github/FUNDING.yml
+node_modules
+dist
+.pnpm-store
+.wrangler
+pnpm-lock.yaml
+worker-configuration.d.ts
+migrations
+.dev.vars
