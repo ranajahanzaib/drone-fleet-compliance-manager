@@ -1,0 +1,38 @@
+[
+  {
+    "id": "anafi",
+    "manufacturer": "Parrot",
+    "name": "Parrot ANAFI",
+    "source": "https://www.parrot.com/en/drones/anafi/technical-specifications",
+    "weightGrams": 320,
+    "authorization": "Unknown",
+    "variant": null
+  },
+  {
+    "id": "anafi-ai",
+    "manufacturer": "Parrot",
+    "name": "Parrot ANAFI Ai",
+    "source": "https://www.parrot.com/en/drones/anafi-ai/technical-documentation/technical-specifications",
+    "weightGrams": 898,
+    "authorization": "Unknown",
+    "variant": null
+  },
+  {
+    "id": "skydio-2",
+    "manufacturer": "Skydio",
+    "name": "Skydio 2",
+    "source": "https://support.skydio.com/hc/en-us/articles/5338292379803-Comparing-Skydio-2-and-Skydio-2",
+    "weightGrams": 790,
+    "authorization": "Unknown",
+    "variant": null
+  },
+  {
+    "id": "skydio-2-plus",
+    "manufacturer": "Skydio",
+    "name": "Skydio 2+",
+    "source": "https://support.skydio.com/hc/en-us/articles/5338292379803-Comparing-Skydio-2-and-Skydio-2",
+    "weightGrams": 790,
+    "authorization": "Unknown",
+    "variant": null
+  }
+]

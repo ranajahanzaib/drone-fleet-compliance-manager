@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mini-3",
+    "manufacturer": "DJI",
+    "name": "DJI Mini 3",
+    "source": "https://www.dji.com/global/mini-3/specs",
+    "sourceTitle": "DJI Mini 3 - Specs - DJI",
+    "retrievedAt": "2026-12-19T15:55:03.957766+00:00",
+    "contentHash": "de721f4d61a9519bb8efe4415a08ffb4793a560b013f3ea420039a1737ab2606",
+    "authorization": "Unknown",
+    "variant": null,
+    "weightGrams": null
+  },
+  {
+    "id": "mini-4-pro",
+    "manufacturer": "DJI",
+    "name": "DJI Mini 4 Pro",
+    "source": "https://www.dji.com/global/mini-4-pro/specs",
+    "sourceTitle": "DJI Mini 4 Pro - Specs - DJI",
+    "retrievedAt": "2026-12-19T15:55:04.366513+00:00",
+    "contentHash": "86e5442f41118dac4ed4880a3c5db9d52bfb0e92aec1f8a97b21e1f5d1b1f0e2",
+    "authorization": "Unknown",
+    "variant": null,
+    "weightGrams": null
+  },
+  {
+    "id": "air-3s",
+    "manufacturer": "DJI",
+    "name": "DJI Air 3S",
+    "source": "https://www.dji.com/global/air-3s/specs",
+    "sourceTitle": "DJI Air 3S - Specs - DJI",
+    "retrievedAt": "2026-12-19T15:55:05.565153+00:00",
+    "contentHash": "ab04760912d39c22a63bc7fa6f3146146f9486c7acfa7ea402b6acee8dc2a5a0",
+    "authorization": "Unknown",
+    "variant": null,
+    "weightGrams": null
+  },
+  {
+    "id": "mavic-3-pro",
+    "manufacturer": "DJI",
+    "name": "DJI Mavic 3 Pro",
+    "source": "https://www.dji.com/global/mavic-3-pro/specs",
+    "sourceTitle": "DJI Mavic 3 Pro - Specs - DJI",
+    "retrievedAt": "2026-12-19T15:55:06.008295+00:00",
+    "contentHash": "9b2d684ae5aa4ea50a9d77844f5b89fa2a432c0591911b15487535326527aca1",
+    "authorization": "Unknown",
+    "variant": null,
+    "weightGrams": null
+  },
+  {
+    "id": "avata-2",
+    "manufacturer": "DJI",
+    "name": "DJI Avata 2",
+    "source": "https://www.dji.com/global/avata-2/specs",
+    "sourceTitle": "DJI Avata 2 - FPV Drone - Specs - DJI",
+    "retrievedAt": "2026-12-19T15:55:06.149849+00:00",
+    "contentHash": "07370f6b39156f7c71c8557b023a440f9dfc6a1f2526b97b6111b6d5b9ee8a4c",
+    "authorization": "Unknown",
+    "variant": null,
+    "weightGrams": null
+  },
+  {
+    "id": "neo",
+    "manufacturer": "DJI",
+    "name": "DJI Neo",
+    "source": "https://www.dji.com/global/neo/specs",
+    "sourceTitle": "DJI Neo - Specs - DJI",
+    "retrievedAt": "2026-12-19T15:55:06.954813+00:00",
+    "contentHash": "6764e46e91aef755a7539b4f7dd831819b47bdd4ee97aec9175a8a4e22929896",
+    "authorization": "Unknown",
+    "variant": null,
+    "weightGrams": null
+  }
+]
