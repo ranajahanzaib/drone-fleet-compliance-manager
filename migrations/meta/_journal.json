@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797695525457,
+      "tag": "0000_yielding_whirlwind",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797695831611,
+      "tag": "0001_short_triton",
+      "breakpoints": true
+    }
+  ]
+}
